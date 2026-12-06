@@ -20,7 +20,7 @@
 
 ![Hello 调用链。gateway 转发 HTTP 到 order，order 发现并通过 gRPC 直连 user，随后向 RabbitMQ 发布事件，由 user 异步消费。](./assets/hello-flow.svg)
 
-在 `example-order` 和 `example-user` 的 Hello 示例中，实线是业务流量，虚线是实例发现。用 HTTP 响应里的 `trace_id` 可以查到对应的 RPC 和消费日志，关闭 OTLP 上报后也一样。
+在 [example-order](https://github.com/goairix/example-order) 和 [example-user](https://github.com/goairix/example-user) 的 Hello 示例中，实线是业务流量，虚线是实例发现。用 HTTP 响应里的 `trace_id` 可以查到对应的 RPC 和消费日志，关闭 OTLP 上报后也一样。
 
 ### 组件导航
 
